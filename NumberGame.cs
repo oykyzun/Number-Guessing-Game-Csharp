@@ -1,12 +1,11 @@
 
+// input for a number generator
 
-using System.Runtime.CompilerServices;
+// ask for the number
 
-Console.WriteLine("What is Mat:");
+// answer on the input area
 
-string Mat = Console.ReadLine();
-
-Console.WriteLine("Mat is: " + Mat);
+// yes, it is correct. or no, the number is: bla bla 
 
 
 
