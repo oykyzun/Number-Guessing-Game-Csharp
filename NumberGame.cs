@@ -15,12 +15,12 @@ int x = Int32.Parse(no);
 
 // yes, it is correct. or no, the number is: bla bla 
 
-if (x == 6)
+if (x == number)
 {
     Console.WriteLine("yes, it is correct.");
 }
 
 else 
 {
-    Console.WriteLine("no, the correct answer is 6.");
+    Console.WriteLine("no, the correct answer is " + number + ".");
 }
